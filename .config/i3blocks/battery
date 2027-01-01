@@ -1,4 +1,8 @@
 #!/bin/bash
+
+# Exit silently if no battery (hides block completely)
+[[ ! -d /sys/class/power_supply/BAT0 ]] && exit 0
+
 capacity=$(cat /sys/class/power_supply/BAT0/capacity)
 status=$(cat /sys/class/power_supply/BAT0/status)
 
