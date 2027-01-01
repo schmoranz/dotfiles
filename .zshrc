@@ -138,3 +138,4 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 # >>> Codex installer >>>
 export PATH="/home/x1/.local/bin:$PATH"
 # <<< Codex installer <<<
+alias dot='git --git-dir=$HOME/.dotfiles --work-tree=$HOME'
