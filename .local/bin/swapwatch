@@ -1,0 +1,15 @@
+#!/bin/bash
+notified=false
+
+while true; do
+  swap_used=$(awk '/SwapFree/ {free=$2} /SwapTotal/ {total=$2} END {print total-free}' /proc/meminfo)
+
+  if (( swap_used > 10000 )) && [[ "$notified" == false ]]; then
+    notify-send -u low -h string:suppress-sound:true "Using page file" "$((swap_used/1024))MB in swap"
+    notified=true
+  elif (( swap_used < 5000 )); then
+    notified=false
+  fi
+
+  sleep 10
+done

@@ -1,0 +1,11 @@
+# Custom markdown with orange headers - MUST be before system includes
+syntax "md" "\.md$"
+color 208 "^# .*"
+color 209 "^## .*"
+color 215 "^### .*"
+color 216 "^#### .*"
+color 222 "^##### .*"
+color 223 "^###### .*"
+
+# Include system syntax files for everything else
+include /usr/share/nano-syntax-highlighting/*.nanorc

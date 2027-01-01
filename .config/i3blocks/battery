@@ -1,0 +1,17 @@
+#!/bin/bash
+capacity=$(cat /sys/class/power_supply/BAT0/capacity)
+status=$(cat /sys/class/power_supply/BAT0/status)
+
+if [[ $capacity -lt 30 ]]; then
+    color="#ff6b6b"
+else
+    color="#a3d9a5"
+fi
+
+if [[ $status == "Charging" ]]; then
+    echo "• BAT ${capacity}%"
+else
+    echo "BAT ${capacity}%"
+fi
+echo ""
+echo "$color"

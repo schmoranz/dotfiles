@@ -1,0 +1,19 @@
+#!/bin/bash
+
+STATE_FILE="/tmp/i3blocks_time_format"
+
+# Toggle state on click
+if [[ -n "$BLOCK_BUTTON" ]]; then
+    if [[ -f "$STATE_FILE" ]]; then
+        rm "$STATE_FILE"
+    else
+        touch "$STATE_FILE"
+    fi
+fi
+
+# Display based on state
+if [[ -f "$STATE_FILE" ]]; then
+    date "+%Y-%m-%d %H:%M:%S"
+else
+    date "+%a %-d %H:%M"
+fi

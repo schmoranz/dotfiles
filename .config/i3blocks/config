@@ -1,0 +1,14 @@
+# i3blocks configuration file
+
+# Global properties
+separator=true
+separator_block_width=15
+
+[battery]
+command=~/.config/i3blocks/battery
+interval=30
+signal=1
+
+[time]
+command=~/.config/i3blocks/time
+interval=1

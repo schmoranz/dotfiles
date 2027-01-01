@@ -1,0 +1,9 @@
+[user]
+	name = =
+	email = =
+	email = =
+	name = =
+[core]
+	autocrlf = input
+[init]
+	defaultBranch = main
