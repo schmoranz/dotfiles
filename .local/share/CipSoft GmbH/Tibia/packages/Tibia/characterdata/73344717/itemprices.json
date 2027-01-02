@@ -1,0 +1,9 @@
+{
+    "customSalePrices": {
+    },
+    "primaryLootValueSources": {
+        "3048": "market",
+        "53002": "market",
+        "53003": "market"
+    }
+}

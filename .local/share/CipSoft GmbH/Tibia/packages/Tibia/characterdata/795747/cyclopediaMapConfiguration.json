@@ -1,0 +1,33 @@
+{
+    "areaID": 2,
+    "selectedMarkers": [
+        2,
+        15,
+        3,
+        16,
+        17,
+        4,
+        18,
+        6,
+        19,
+        12,
+        0,
+        13,
+        1,
+        14,
+        11,
+        10,
+        9,
+        8,
+        7,
+        5
+    ],
+    "shadingValue": 1,
+    "showAreaAndSubAreaInfo": true,
+    "showDisplay": true,
+    "showHouseMarker": true,
+    "showNPCMarker": true,
+    "showNavigation": true,
+    "showPassageMarker": true,
+    "surfaceView": false
+}

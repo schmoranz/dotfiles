@@ -1,0 +1,12 @@
+{
+    "desiredDamageTypesVisible": true,
+    "desiredDpsGaugeVisible": false,
+    "desiredDpsGraphVisible": false,
+    "desiredHpsGaugeVisible": false,
+    "desiredHpsGraphVisible": false,
+    "dpsGaugeTargetValue": 0.1,
+    "hpsGaugeTargetValue": 0.1,
+    "maxDamageImpact": 340,
+    "maxHealingImpact": 283,
+    "showSessionValues": false
+}

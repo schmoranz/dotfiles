@@ -1,0 +1,22 @@
+{
+    "customSalePrices": {
+    },
+    "primaryLootValueSources": {
+        "10302": "market",
+        "10308": "market",
+        "11492": "market",
+        "19358": "market",
+        "3074": "market",
+        "3288": "market",
+        "3366": "market",
+        "3387": "market",
+        "5899": "market",
+        "5918": "market",
+        "841": "market",
+        "9055": "market",
+        "9633": "market",
+        "9643": "market",
+        "9667": "market",
+        "9668": "market"
+    }
+}

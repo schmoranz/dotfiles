@@ -1,0 +1,11 @@
+{
+    "blacklistTypes": [
+        3492,
+        3582,
+        9692,
+        3577
+    ],
+    "listType": "blacklist",
+    "whitelistTypes": [
+    ]
+}

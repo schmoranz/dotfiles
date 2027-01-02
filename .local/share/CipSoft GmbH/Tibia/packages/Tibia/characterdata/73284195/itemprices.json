@@ -1,0 +1,31 @@
+{
+    "customSalePrices": {
+    },
+    "primaryLootValueSources": {
+        "10272": "market",
+        "10308": "market",
+        "11443": "market",
+        "11444": "market",
+        "11456": "market",
+        "11487": "market",
+        "11492": "market",
+        "12600": "market",
+        "17809": "market",
+        "17817": "market",
+        "17818": "market",
+        "17819": "market",
+        "17846": "market",
+        "17859": "market",
+        "3048": "market",
+        "3345": "market",
+        "53002": "market",
+        "53003": "market",
+        "53004": "market",
+        "5552": "market",
+        "5897": "market",
+        "5918": "market",
+        "9633": "market",
+        "9643": "market",
+        "9651": "market"
+    }
+}

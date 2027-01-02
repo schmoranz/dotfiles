@@ -1,0 +1,42 @@
+{
+    "hiddenQuestLines": [
+    ],
+    "options": {
+        "autoTrackNewQuests": true,
+        "autoUntrackCompletedQuests": true,
+        "showCompletedInQuestLog": true,
+        "showHiddenInQuestLog": false
+    },
+    "pinnedQuestLines": [
+    ],
+    "trackedQuests": [
+        {
+            "id": 4664,
+            "isPinned": false
+        },
+        {
+            "id": 6748,
+            "isPinned": false
+        },
+        {
+            "id": 581,
+            "isPinned": false
+        },
+        {
+            "id": 582,
+            "isPinned": false
+        },
+        {
+            "id": 434,
+            "isPinned": false
+        },
+        {
+            "id": 437,
+            "isPinned": false
+        },
+        {
+            "id": 6750,
+            "isPinned": false
+        }
+    ]
+}

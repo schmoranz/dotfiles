@@ -1,0 +1,15 @@
+{
+    "autoTrackAboveValue": 1000,
+    "trackedItems": [
+        {
+            "dropCount": 23,
+            "objectType": 11492,
+            "recordStartTimestamp": 1717257290
+        },
+        {
+            "dropCount": 5,
+            "objectType": 5883,
+            "recordStartTimestamp": 1727000021
+        }
+    ]
+}
