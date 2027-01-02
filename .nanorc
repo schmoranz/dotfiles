@@ -9,3 +9,11 @@ color 223 "^###### .*"
 
 # Include system syntax files for everything else
 include /usr/share/nano-syntax-highlighting/*.nanorc
+
+# Modern keybindings
+bind ^X cut main
+bind ^C copy main
+bind ^V paste all
+bind ^Q exit all
+bind ^S savefile main
+bind ^W writeout main
